@@ -6,8 +6,8 @@ metadata:
 spec:
   description: Project for App1 frontend and backend workloads
   sourceRepos:
-    - https://github.com/CloudWithVarJosh/app1-frontend-config.git
-    - https://github.com/CloudWithVarJosh/app1-backend-config.git
+    - https://github.com/sushitha-19/app1-frontend-config.git
+    - https://github.com/sushitha-19/app1-backend-config.git
   destinations:
     - namespace: app1-*
       server: https://kubernetes.default.svc
@@ -23,6 +23,10 @@ spec:
       kind: ConfigMap
     - group: ""
       kind: Secret
+    - group: ""
+      kind: ResourceQuota
+    - group: ""
+      kind: ServiceAccount
   clusterResourceBlacklist:
     - group: rbac.authorization.k8s.io
       kind: ClusterRole
