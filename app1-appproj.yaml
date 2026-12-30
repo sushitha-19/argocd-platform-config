@@ -24,14 +24,14 @@ spec:
     - group: ""
       kind: Secret
     - group: ""
-      kind: ResourceQuota
-    - group: ""
       kind: ServiceAccount
   clusterResourceBlacklist:
     - group: rbac.authorization.k8s.io
       kind: ClusterRole
     - group: rbac.authorization.k8s.io
       kind: ClusterRoleBinding
+    - group: batch
+      kind: job
   roles:
     - name: dev-readonly
       description: Read-only access for developers
